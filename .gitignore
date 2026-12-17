@@ -1,0 +1,28 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local camera calibration and downloaded pose model
+/pc/seat-*.json
+/pc/pose_landmarker_lite.task
+
+# Board save files
+/arduino/data/progress.json
+/arduino/data/progress.tmp
+
+# Frontend dependencies and build caches
+node_modules/
+.vite/
+.next/
+/arduino/python/public/_next/
+/frontend/dist/
+npm-debug.log*
+
+# Local configuration and OS metadata
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

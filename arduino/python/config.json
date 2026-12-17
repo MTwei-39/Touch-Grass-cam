@@ -1,0 +1,5 @@
+{
+  "goal_seconds": 86400,
+  "away_grace_seconds": 300,
+  "decay_per_second": 2
+}

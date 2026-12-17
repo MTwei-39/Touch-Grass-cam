@@ -1,0 +1,6 @@
+name: Touch Grass 1.1
+description: Presence-driven garden and dashboard
+ports:
+- 8791
+bricks: []
+icon: 🌱
