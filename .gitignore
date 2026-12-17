@@ -3,6 +3,7 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.github
 
 # Local camera calibration and downloaded pose model
 /pc/seat-*.json
